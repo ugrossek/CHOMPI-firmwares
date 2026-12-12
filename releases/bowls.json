@@ -1,0 +1,17 @@
+{
+  "versions": [
+    {
+      "tag": "v1.0.0",
+      "version": "1.0",
+      "prerelease": false,
+      "published": "2026-12-12T21:15:49Z",
+      "url": "https://github.com/lnetzel/CHOMPI-Bowls/releases/tag/v1.0.0",
+      "asset": "CHOMPI_BOWLS_v1.0.bin",
+      "asset_id": 871821713,
+      "asset_updated": "2026-12-12T21:15:47Z",
+      "download": "https://github.com/lnetzel/CHOMPI-Bowls/releases/download/v1.0.0/CHOMPI_BOWLS_v1.0.bin",
+      "size": 237560,
+      "sha256": "6d5da16ee647950611c9fa3bd64e9f7e1876f9a9d8fe0c87b7846360031cecb7"
+    }
+  ]
+}
