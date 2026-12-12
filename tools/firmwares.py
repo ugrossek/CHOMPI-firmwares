@@ -194,6 +194,8 @@ def entry_problems(eid, e, all_entries):
             bad.append(f"`card` {e['card']} is already used by `{other}`")
     if len(e["title"]) > 24:
         bad.append("`title`: 24 characters at most")
+    if not e["title"].strip() or e["title"] != e["title"].strip():
+        bad.append("`title`: no spaces at the start or the end")
     if not 10 <= len(e["summary"]) <= 200:
         bad.append("`summary`: one sentence, 10-200 characters")
     if "color" in e and not re.match(r"^#[0-9A-F]{6}$", str(e["color"])):
