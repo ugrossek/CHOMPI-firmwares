@@ -1,0 +1,17 @@
+{
+  "title": "CHOMPI-BOWLS",
+  "card": "BOWLS",
+  "author": "lnetzel",
+  "summary": "A six-voice Tibetan bowls emulator.",
+  "folder": "BOWLS",
+  "files": {
+    "path": "Factory Presets",
+    "match": "\\.json$",
+    "what": "presets"
+  },
+  "maintainers": ["lnetzel"],
+  "source": {
+    "repo": "lnetzel/CHOMPI-Bowls",
+    "asset": "^CHOMPI_BOWLS_v(?P<v>[\\d.]+)\\.bin$"
+  }
+}
