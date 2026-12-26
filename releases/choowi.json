@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "tag": "choowi-1.0.0",
+      "version": "1.0.0",
+      "prerelease": false,
+      "published": "2026-12-26T13:34:25Z",
+      "url": "https://github.com/myth-world/Forge/releases/tag/choowi-1.0.0",
+      "asset": "FORGE.bin",
+      "asset_id": 946634792,
+      "asset_updated": "2026-12-26T13:34:19Z",
+      "download": "https://github.com/myth-world/Forge/releases/download/choowi-1.0.0/FORGE.bin",
+      "size": 256968,
+      "sha256": "770172cf0aa2905d86f64d104e0c3fea5bd499449a28acdf2ee23f4b9499ac17"
+    },
+    {
       "tag": "choowi-0.20.0-rc3",
       "version": "0.20.0-rc3",
       "prerelease": false,
